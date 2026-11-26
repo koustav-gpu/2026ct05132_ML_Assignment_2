@@ -1,0 +1,52 @@
+{
+  "source": "UCI Optical Recognition of Handwritten Digits (sklearn copy)",
+  "seed": 5132,
+  "rows": 1797,
+  "feature_columns": 64,
+  "missing_total": 0,
+  "duplicate_rows": 0,
+  "numeric_features": 64,
+  "categorical_features": 0,
+  "class_counts": {
+    "0": 178,
+    "1": 182,
+    "2": 177,
+    "3": 183,
+    "4": 181,
+    "5": 182,
+    "6": 181,
+    "7": 179,
+    "8": 174,
+    "9": 180
+  },
+  "imbalance_ratio_max_to_min": 1.052,
+  "rows_after_cleaning": 1797,
+  "train_size": 1437,
+  "test_size": 360,
+  "train_class_share": {
+    "0": 0.0988,
+    "1": 0.1009,
+    "2": 0.0988,
+    "3": 0.1016,
+    "4": 0.1009,
+    "5": 0.1016,
+    "6": 0.1009,
+    "7": 0.0995,
+    "8": 0.0967,
+    "9": 0.1002
+  },
+  "test_class_share": {
+    "0": 0.1,
+    "1": 0.1028,
+    "2": 0.0972,
+    "3": 0.1028,
+    "4": 0.1,
+    "5": 0.1,
+    "6": 0.1,
+    "7": 0.1,
+    "8": 0.0972,
+    "9": 0.1
+  },
+  "python": "3.13.18",
+  "sklearn": "1.9.1"
+}
